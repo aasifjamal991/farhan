@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Portfolio - Farhan Sayeed Masoodi</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.css" />
+</head>
+<body>
+
+  <!-- Navbar will be loaded here -->
+  <div id="navbar"></div>
+
+  <section class="container">
+    <h1 class="section-title">Farhan Sayeed Masoodi - Portfolio</h1>
+    <p class="section-subtitle">A collection of visual stories and documentary work</p>
+
+    <!-- Filter Buttons -->
+    <div class="portfolio-filters">
+      <button class="filter-btn active" data-filter="documentary">Documentaries</button>
+      <button class="filter-btn" data-filter="photo-story">Photo Stories</button>
+      <button class="filter-btn" data-filter="photo-essay">Photo Essays</button>
+      <button class="filter-btn" data-filter="published">Published</button>
+      <button class="filter-btn" data-filter="photographs">Photographs</button>
+    </div>
+
+    <!-- Portfolio Container -->
+    <div class="portfolio-container">
+      <!-- Documentaries -->
+      <div class="portfolio-item documentary">
+        <a data-fancybox="documentary" href="https://www.youtube.com/embed/jxoz83PNgxg?autoplay=1&rel=0" data-caption="Sinking Dreams">
+          <img src="https://img.youtube.com/vi/jxoz83PNgxg/0.jpg" alt="Sinking Dreams">
+          <div class="caption">SINKING DREAMS</div>
+        </a>
+      </div>
+
+      <div class="portfolio-item documentary">
+        <a data-fancybox="documentary" href="https://www.youtube.com/embed/HWXeheGTaog?autoplay=1&rel=0" data-caption="Sinking Dreams">
+          <img src="https://img.youtube.com/vi/HWXeheGTaog/0.jpg" alt="Sinking Dreams">
+          <div class="caption">WORKING GHOSTS</div>
+        </a>
+      </div>
+
+      <!-- Photo Stories -->
+      <div class="portfolio-item photo-story">
+        <a href="https://thekashmiriyat.co.uk/with-crops-ripening-bear-attacks-spike-in-mawer-kashmir/" target="_blank" rel="noopener noreferrer" class="photo-story-link">
+          <img src="https://farhanonfrontline.in/assets/images/bear-attacks.jpeg" alt="Bear Attacks in Mawer">
+          <div class="caption">Bear Attacks in Mawer</div>
+        </a>
+      </div>
+
+      <div class="portfolio-item photo-story">
+        <a href="https://thekashmiriyat.co.uk/beyond-the-flag-a-tale-of-two-indias/" target="_blank" rel="noopener noreferrer" class="photo-story-link">
+          <img src="https://farhanonfrontline.in/assets/images/two-indias.jpeg" alt="A Tale of Two Indias">
+          <div class="caption">A Tale of Two Indias</div>
+        </a>
+      </div>
+      <div class="portfolio-item photo-story">
+        <a href="https://thekashmiriyat.co.uk/innocence-betrayed-faizans-entrancing-eyes-and-exploitative-social-media-saga/" target="_blank" rel="noopener noreferrer" class="photo-story-link">
+          <img src="https://farhanonfrontline.in/assets/images/innocence-betrayed.jpeg" alt="Bear Attacks in Mawer">
+          <div class="caption">Innocence Betrayed</div>
+        </a>
+      </div>
+
+      <!-- Photo Essays -->
+      <div class="portfolio-item photo-essay">
+        <div class="photo-essay-card">
+          <div class="photo-essay-preview">
+            <img src="asset/images/cover.png" alt="Season of Grief Photo Essay Cover">
+            <div class="preview-overlay">
+              <a href="asset/pdfs/season-of-grief.pdf" 
+                 class="preview-button" 
+                 target="_blank"
+                 rel="noopener noreferrer">
+                <i class="fas fa-eye"></i> Preview
+              </a>
+            </div>
+          </div>
+          <div class="photo-essay-details">
+            <h3>THE SEASON OF GRIEF</h3>
+            <p class="authors">By Mohsin Aarif and Farhaan Masoodi</p>
+            <p class="description">A poignant visual exploration of loss and resilience in conflict zones</p>
+            <div class="action-buttons">
+              <a href="asset/pdfs/season-of-grief.pdf" 
+                 class="download-button" 
+                 target="_blank"
+                 rel="noopener noreferrer">
+                <i class="fas fa-file-pdf"></i> View Full PDF
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+<!-- Published Works -->
+<div class="portfolio-item published">
+  <div class="published-section">
+    <h2 class="section-title">Published Photographs</h2>
+    <p class="section-subtitle">Featured in renowned publications</p>
+
+    <div class="published-gallery">
+      <!-- Photo 1 -->
+      <div class="published-item">
+        <a href="https://farhanonfrontline.in/assets/images/photo-1.jpeg" 
+           data-fancybox="published" 
+           data-caption="The Indian Express - Nov 2024">
+          <img src="https://farhanonfrontline.in/assets/images/photo-1.jpeg" 
+               alt="Indian Express Publication">
+          <div class="publication-overlay">
+            <div class="publication-info">
+              <span class="publication-name">The Indian Express</span>
+              <span class="publish-date">Nov 2024</span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Photo 2 -->
+      <div class="published-item">
+        <a href="https://farhanonfrontline.in/assets/images/photo-2.jpeg" 
+           data-fancybox="published" 
+           data-caption="The Indian Express - Nov 13, 2024">
+          <img src="https://farhanonfrontline.in/assets/images/photo-2.jpeg" 
+               alt="Indian Express Publication">
+          <div class="publication-overlay">
+            <div class="publication-info">
+              <span class="publication-name">The Indian Express</span>
+              <span class="publish-date">Nov 13, 2024</span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Photo 3 -->
+      <div class="published-item">
+        <a href="https://farhanonfrontline.in/assets/images/photo-3.jpeg" 
+           data-fancybox="published" 
+           data-caption="The Indian Express - Nov 21, 2024">
+          <img src="https://farhanonfrontline.in/assets/images/photo-3.jpeg" 
+               alt="Indian Express Publication">
+          <div class="publication-overlay">
+            <div class="publication-info">
+              <span class="publication-name">The Indian Express</span>
+              <span class="publish-date">Nov 21, 2024</span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Photo 4 -->
+      <div class="published-item">
+        <a href="https://farhanonfrontline.in/assets/images/photo-4.jpeg" 
+           data-fancybox="published" 
+           data-caption="The Indian Express - Nov 2024">
+          <img src="https://farhanonfrontline.in/assets/images/photo-4.jpeg" 
+               alt="Indian Express Publication">
+          <div class="publication-overlay">
+            <div class="publication-info">
+              <span class="publication-name">The Indian Express</span>
+              <span class="publish-date">Nov 2024</span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Image 30 -->
+      <div class="published-item">
+        <a href="https://farhanonfrontline.in/assets/images/image30.jpeg" 
+           data-fancybox="published" 
+           data-caption="The Indian Express - Dec 2024">
+          <img src="https://farhanonfrontline.in/assets/images/image30.jpeg" 
+               alt="Indian Express Publication">
+          <div class="publication-overlay">
+            <div class="publication-info">
+              <span class="publication-name">The Indian Express</span>
+              <span class="publish-date">Dec 2024</span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Image 31 -->
+      <div class="published-item">
+        <a href="https://farhanonfrontline.in/assets/images/image31.jpeg" 
+           data-fancybox="published" 
+           data-caption="The Indian Express - Dec 2024">
+          <img src="https://farhanonfrontline.in/assets/images/image31.jpeg" 
+               alt="Indian Express Publication">
+          <div class="publication-overlay">
+            <div class="publication-info">
+              <span class="publication-name">The Indian Express</span>
+              <span class="publish-date">Dec 2024</span>
+            </div>
+          </div>
+        </a>
+      </div>
+
+      <!-- Image 32 -->
+      <div class="published-item">
+        <a href="https://farhanonfrontline.in/assets/images/image32.jpeg" 
+           data-fancybox="published" 
+           data-caption="The Indian Express - Nov 2024">
+          <img src="https://farhanonfrontline.in/assets/images/image32.jpeg" 
+               alt="Indian Express Publication">
+          <div class="publication-overlay">
+            <div class="publication-info">
+              <span class="publication-name">The Indian Express</span>
+              <span class="publish-date">Nov 2024</span>
+            </div>
+          </div>
+        </a>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+      <!-- Photographs -->
+     <div class="portfolio-item photographs">
+  <a href="https://farhanonfrontline.in/assets/images/photograph1.jpg"
+     data-fancybox="photographs">
+    <img src="https://farhanonfrontline.in/assets/images/photograph1.jpg">
+  </a>
+  <a href="https://farhanonfrontline.in/assets/images/photograph2.jpg"
+     data-fancybox="photographs">
+    <img src="https://farhanonfrontline.in/assets/images/photograph2.jpg">
+  </a>
+  <a href="https://farhanonfrontline.in/assets/images/photograph3.jpg"
+     data-fancybox="photographs">
+    <img src="https://farhanonfrontline.in/assets/images/photograph3.jpg">
+  </a>
+  <a href="https://farhanonfrontline.in/assets/images/photograph4.jpg"
+     data-fancybox="photographs">
+    <img src="https://farhanonfrontline.in/assets/images/photograph4.jpg">
+  </a>
+  <a href="https://farhanonfrontline.in/assets/images/photograph5.jpg"
+     data-fancybox="photographs">
+    <img src="https://farhanonfrontline.in/assets/images/photograph5.jpg">
+  </a>
+  <a href="https://farhanonfrontline.in/assets/images/photograph6.jpg"
+     data-fancybox="photographs">
+    <img src="https://farhanonfrontline.in/assets/images/photograph6.jpg">
+  </a>
+</div>
+
+
+    </div>
+  </section>
+
+  <!-- Footer will be loaded here -->
+  <div id="footer"></div>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/fancybox/3.5.7/jquery.fancybox.min.js"></script>
+  <script src="main.js"></script>
+  <script src="portfolio.js"></script>
+</body>
+</html>

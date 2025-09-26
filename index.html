@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Farhan Sayeed Masoodi - Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  
+  <script src="main.js" defer></script>
+  <style>
+      .featured {
+  background: #f8f9fa;
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.quote-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 30px;
+  background: #ffffff;
+  border-left: 5px solid #FF0B55;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  border-radius: 8px;
+}
+
+.quote-container blockquote {
+  font-family: 'Georgia', serif;
+  font-size: 1.3rem;
+  font-style: italic;
+  color: #333;
+  line-height: 1.6;
+  position: relative;
+  padding-left: 30px;
+}
+
+.quote-container blockquote::before {
+  content: "“";
+  font-size: 4rem;
+  color: #FF0B55;
+  position: absolute;
+  left: 0;
+  top: -10px;
+  line-height: 1;
+}
+
+.quote-container footer {
+  margin-top: 15px;
+  font-size: 1rem;
+  color: #666;
+  font-weight: bold;
+}
+
+  </style>
+</head>
+
+<body>
+  <div id="navbar"></div>
+  <!-- Hero Section -->
+  <header>
+    <div class="slideshow"></div>
+    <div class="overlay">
+      <h1>Farhan Sayeed Masoodi</h1>
+      <p>Associate Photo Editor, Reuters</p>
+      <p>Telling global stories through compelling visuals.</p>
+      <a href="portfolio.html">View Portfolio</a>
+    </div>
+  </header>
+
+<!-- Featured Projects -->
+<section class="featured">
+  <div class="quote-container">
+    <blockquote>
+      “Great Photography requires steadiness of hand and heart. Very often the window to take an important picture is only open for a fraction of a second. Waver or hesitate, even if the world is crashing down around you, and the moment will pass.”
+      <footer>— Chris Hondros</footer>
+    </blockquote>
+  </div>
+</section>
+  
+
+  <!-- Clients & Publications -->
+  <section class="clients">
+    <h2>Clients & Publications</h2>
+    <div class="client-logos">
+      <div>Indian Express</div>
+      <div>New Internationalist</div>
+      <div>Zele Investigators</div>
+    </div>
+    <p>Published in globally respected platforms</p>
+  </section>
+  <div id="footer"></div>
+</body>
+</html>
